@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+</head>
+<body>
+    <header>{{>header}}</header>
+
+
+  <section class="info-section">
+  <div class="container">
+    <div class="info-card">
+   <h2>  name :  {{name}}</h2>
+    <h2>  age : {{age}}</h2>
+    <h2>  city : {{city}}</h2>
+
+     <h3 class="list-title"> Contact List</h3>
+      <ul class="contact-list">
+        {{#each arr}}
+          <li>{{name}} - {{phone}}</li>
+        {{/each}}
+      </ul>
+
+      <div class="image-box">
+    <img src={{img1}} alt="">
+      </div>
+    </div>
+  </div>
+</section>
+  
+
+
+
+
+ 
+
+      <footer>{{>footer}}</footer>
+
+</body>
+</html>
